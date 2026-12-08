@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practica ciberseguridad con cinco juegos educativos sobre phishing, herramientas de protección, navegación segura, defensa por capas y una terminal CTF simulada.">
+  <title>Juegos de ciberseguridad | Ruta Cibersegura</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/progress.js" defer></script>
+  <script src="../js/data/games-data.js" defer></script>
+  <script src="../js/games.js" defer></script>
+  <script src="../js/cyber-runner.js" defer></script>
+  <script src="../js/firewall-defender.js" defer></script>
+  <script src="../js/terminal-ctf.js" defer></script>
+</head>
+<body data-page="juegos">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RC</span><span>Ruta Cibersegura</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-menu-toggle><span class="menu-toggle-lines" aria-hidden="true"></span><span class="visually-hidden">Abrir menú</span></button>
+      <nav class="site-nav" id="main-navigation" aria-label="Navegación principal" data-navigation>
+        <ul class="nav-list"><li><a href="../index.html" data-nav="inicio">Inicio</a></li><li><a href="ruta-aprendizaje.html" data-nav="ruta">Ruta</a></li><li><a href="situaciones.html" data-nav="situaciones">Situaciones</a></li><li><a href="retos.html" data-nav="retos">Retos</a></li><li><a href="juegos.html" data-nav="juegos">Juegos</a></li><li><a href="evaluacion.html" data-nav="evaluacion">Evaluación</a></li><li><a href="glosario.html" data-nav="glosario">Glosario</a></li><li><a href="recursos.html" data-nav="recursos">Recursos</a></li><li><a href="acerca.html" data-nav="acerca">Acerca</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-hero game-hero">
+      <div class="container game-hero-grid">
+        <div>
+          <span class="eyebrow">Central de misiones</span>
+          <h1>Entrena tu criterio, no solo tus reflejos</h1>
+          <p>Resuelve cinco laboratorios de dificultad progresiva. No hay límite de tiempo y puedes repetir cada misión hasta comprender el procedimiento.</p>
+          <div class="button-row"><a class="button" href="#misiones">Elegir misión</a><a class="button button-secondary" href="#como-jugar">Cómo jugar</a></div>
+        </div>
+        <div class="mission-console" aria-hidden="true"><span>05</span><strong>misiones locales</strong><small>Sin cuentas · Sin conexiones externas</small></div>
+      </div>
+    </header>
+
+    <section class="section section-alt" id="como-jugar" aria-labelledby="instrucciones-juegos">
+      <div class="container grid-2">
+        <div><span class="eyebrow">Antes de comenzar</span><h2 id="instrucciones-juegos">Un laboratorio seguro y controlado</h2><p>Todos los mensajes, archivos, servidores y amenazas son ficticios. Los juegos funcionan únicamente en tu navegador y nunca solicitan contraseñas reales.</p></div>
+        <div class="callout callout-info"><strong>Accesible a tu ritmo</strong>Puedes jugar con teclado, ratón o pantalla táctil. Cyber-Runner y Firewall Defender incluyen un modo por turnos sin movimiento continuo.</div>
+      </div>
+    </section>
+
+    <section class="section" id="misiones" aria-labelledby="titulo-misiones">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Mapa de entrenamiento</span><h2 id="titulo-misiones">Cinco formas de pensar antes de actuar</h2><p>La etiqueta de cada tarjeta indica si la misión ya fue completada en este navegador.</p></div>
+        <div class="game-card-grid">
+          <article class="card game-card"><span class="game-index">01</span><span class="status-pill" data-game-status="juego-detective-phishing">Pendiente</span><h3>Detective de phishing</h3><p>Examina remitentes, mensajes y solicitudes para separar señales confiables de intentos de engaño.</p><a class="card-link" href="#detective-phishing">Abrir misión básica</a></article>
+          <article class="card game-card"><span class="game-index">02</span><span class="status-pill" data-game-status="juego-memoria-cibersegura">Pendiente</span><h3>Cyber Match</h3><p>Combina herramientas visibles y construye un kit de protección digital.</p><a class="card-link" href="#cyber-match">Abrir misión básica</a></article>
+          <article class="card game-card"><span class="game-index">03</span><span class="status-pill" data-game-status="juego-cyber-runner">Pendiente</span><h3>Cyber-Runner</h3><p>Cambia de carril, evita amenazas y recoge decisiones protectoras.</p><a class="card-link" href="#cyber-runner">Abrir misión intermedia</a></article>
+          <article class="card game-card"><span class="game-index">04</span><span class="status-pill" data-game-status="juego-firewall-defender">Pendiente</span><h3>Firewall Defender</h3><p>Combina defensas con amenazas para proteger el servidor escolar.</p><a class="card-link" href="#firewall-defender">Abrir misión avanzada</a></article>
+          <article class="card game-card"><span class="game-index">05</span><span class="status-pill" data-game-status="juego-terminal-ctf">Pendiente</span><h3>Terminal Cibersegura</h3><p>Investiga un sistema de archivos virtual y recupera una bandera educativa.</p><a class="card-link" href="#terminal-ctf">Abrir misión avanzada</a></article>
+        </div>
+        <p class="callout callout-info game-storage-note" data-storage-note hidden><strong>Apertura local</strong>Al abrir archivos directamente, la finalización puede no conservarse entre páginas en algunos navegadores.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt game-mission" id="detective-phishing" aria-labelledby="titulo-detective" data-game-section="juego-detective-phishing">
+      <div class="container">
+        <div class="game-heading"><div><span class="eyebrow">Misión 01 · Nivel básico</span><h2 id="titulo-detective">Detective de phishing</h2><p>Selecciona todas las señales sospechosas y decide si el mensaje es legítimo o intenta engañarte.</p></div><div class="game-score" aria-label="Progreso del juego"><strong data-phishing-progress>Mensaje 1 de 4</strong><span data-phishing-score>100 puntos</span></div></div>
+        <div class="activity game-shell" data-phishing-game>
+          <article class="phishing-message" aria-labelledby="phishing-subject"><dl><div><dt>De</dt><dd data-phishing-sender></dd></div><div><dt>Dirección</dt><dd data-phishing-address></dd></div><div><dt>Asunto</dt><dd id="phishing-subject" data-phishing-subject></dd></div></dl><p data-phishing-body></p></article>
+          <form data-phishing-form>
+            <fieldset data-phishing-fieldset><legend>¿Qué señales del mensaje requieren precaución?</legend><div class="option-list" data-phishing-signals></div></fieldset>
+            <fieldset><legend>Decisión final</legend><div class="option-list"><label class="option"><input type="radio" name="phishing-decision" value="legitimo"><span>El mensaje parece legítimo</span></label><label class="option"><input type="radio" name="phishing-decision" value="sospechoso"><span>El mensaje es sospechoso</span></label></div></fieldset>
+            <div class="button-row"><button class="button" type="submit">Comprobar análisis</button><button class="button button-secondary" type="button" data-phishing-reset>Reiniciar misión</button></div>
+            <div class="feedback" data-feedback aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section game-mission" id="cyber-match" aria-labelledby="titulo-cyber-match" data-game-section="juego-memoria-cibersegura">
+      <div class="container">
+        <div class="game-heading"><div><span class="eyebrow">Misión 02 · Nivel básico</span><h2 id="titulo-cyber-match">Cyber Match: construye tu escudo</h2><p>Intercambia herramientas vecinas para formar líneas de tres o más. No puedes perder: si una jugada no funciona, recibirás ayuda inmediata.</p></div><div class="game-score"><strong data-match-stage>Reto 1 de 3</strong><span><span data-match-score>0</span> puntos · mejor combo ×<span data-match-combo>1</span></span></div></div>
+        <div class="activity game-shell" data-match-game>
+          <div class="match-stage-banner"><div><span class="card-tag">Objetivo actual</span><h3 data-match-title>Protege tus cuentas</h3><p data-match-lesson></p></div><div class="match-targets" data-match-targets aria-label="Progreso del objetivo"></div></div>
+          <p class="game-status" data-match-status>Selecciona una herramienta y después otra que esté a su lado.</p>
+          <div class="match-board" data-match-board aria-label="Tablero Cyber Match de seis filas y seis columnas"></div>
+          <div class="button-row"><button class="button" type="button" data-match-hint>Mostrar una jugada</button><button class="button" type="button" data-match-next hidden>Siguiente reto</button><button class="button button-secondary" type="button" data-match-reset>Reiniciar misión</button></div>
+          <p class="feedback" data-feedback aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt game-mission" id="cyber-runner" aria-labelledby="titulo-runner" data-game-section="juego-cyber-runner">
+      <div class="container">
+        <div class="game-heading"><div><span class="eyebrow">Misión 03 · Nivel intermedio</span><h2 id="titulo-runner">Cyber-Runner: esquiva el phishing</h2><p>Completa doce encuentros. Usa las flechas izquierda y derecha o los botones de carril.</p></div><div class="game-score"><strong data-runner-round>Encuentro 0 de 12</strong><span><span data-runner-lives>3</span> vidas · <span data-runner-score>0</span> puntos</span></div></div>
+        <div class="activity game-shell" data-runner-game>
+          <fieldset class="game-mode"><legend>Modo de juego</legend><div class="mode-options"><label><input type="radio" name="runner-mode" value="animated" checked> Animado</label><label><input type="radio" name="runner-mode" value="turn"> Por turnos</label></div><p data-runner-motion-note hidden>Tu sistema prefiere movimiento reducido; se utilizará el modo por turnos.</p></fieldset>
+          <div class="canvas-frame" data-runner-animated><canvas width="960" height="420" role="img" aria-label="Tres carriles de entrenamiento con un corredor y objetos que se aproximan.">El juego dispone de un modo por turnos equivalente debajo del área visual.</canvas></div>
+          <div class="runner-touch-controls" data-runner-touch><button type="button" data-runner-move="-1" aria-label="Mover al carril de la izquierda">← Izquierda</button><button type="button" data-runner-move="1" aria-label="Mover al carril de la derecha">Derecha →</button></div>
+          <div class="turn-panel" data-runner-turn hidden><p data-runner-event>Inicia la misión para conocer el primer encuentro.</p><div class="lane-buttons" aria-label="Elegir carril"><button type="button" data-runner-lane="0">Carril izquierdo</button><button type="button" data-runner-lane="1">Carril central</button><button type="button" data-runner-lane="2">Carril derecho</button></div></div>
+          <p class="game-status" data-runner-status>Estado: misión preparada.</p>
+          <div class="button-row"><button class="button" type="button" data-runner-start>Iniciar misión</button><button class="button button-secondary" type="button" data-runner-pause disabled>Pausar</button><button class="button button-secondary" type="button" data-runner-reset>Reiniciar</button></div>
+          <div class="feedback" data-feedback aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section game-mission" id="firewall-defender" aria-labelledby="titulo-firewall" data-game-section="juego-firewall-defender">
+      <div class="container">
+        <div class="game-heading"><div><span class="eyebrow">Misión 04 · Nivel avanzado</span><h2 id="titulo-firewall">Firewall Defender</h2><p>Completa el tutorial y coloca la defensa apropiada en cada canal antes de resolver las oleadas.</p></div><div class="game-score"><strong data-firewall-wave>Tutorial</strong><span>Integridad: <span data-firewall-health>6</span> · <span data-firewall-score>0</span> puntos</span></div></div>
+        <div class="activity game-shell" data-firewall-game>
+          <form class="firewall-tutorial" data-firewall-tutorial><fieldset><legend data-firewall-question></legend><div class="option-list" data-firewall-options></div><button class="button" type="submit">Comprobar decisión</button><div class="feedback" data-feedback aria-live="polite"></div></fieldset></form>
+          <div data-firewall-mission hidden>
+            <fieldset class="game-mode"><legend>Resolución de oleadas</legend><div class="mode-options"><label><input type="radio" name="firewall-mode" value="animated" checked> Animada</label><label><input type="radio" name="firewall-mode" value="turn"> Por turnos</label></div><p data-firewall-motion-note hidden>Tu sistema prefiere movimiento reducido; las oleadas se resolverán sin animación.</p></fieldset>
+            <div class="firewall-layout">
+              <div><h3>1. Selecciona una defensa</h3><div class="defense-picker" data-firewall-defenses></div><h3>2. Colócala en un canal</h3><div class="defense-slots" data-firewall-slots></div></div>
+              <div><h3>Amenazas de la próxima oleada</h3><ul class="threat-list" data-firewall-threats></ul></div>
+            </div>
+            <div class="canvas-frame" data-firewall-canvas-frame><canvas width="960" height="360" role="img" aria-label="Representación visual de tres canales que protegen un servidor escolar.">Las defensas también pueden colocarse y resolverse con los botones disponibles.</canvas></div>
+            <p class="game-status" data-firewall-status>Estado: elige defensas para los tres canales.</p>
+            <div class="button-row"><button class="button" type="button" data-firewall-resolve>Resolver oleada</button><button class="button button-secondary" type="button" data-firewall-reset>Reiniciar misión</button></div>
+            <div class="feedback" data-feedback aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt game-mission" id="terminal-ctf" aria-labelledby="titulo-terminal" data-game-section="juego-terminal-ctf">
+      <div class="container">
+        <div class="game-heading"><div><span class="eyebrow">Misión 05 · Nivel avanzado</span><h2 id="titulo-terminal">Terminal Cibersegura: CTF de laboratorio</h2><p>Usa comandos permitidos para investigar un servidor ficticio. Nunca escribas una contraseña real.</p></div><div class="game-score"><strong data-terminal-objective>Objetivo 1 de 6</strong><span><span data-terminal-score>0</span> puntos</span></div></div>
+        <div class="terminal-warning"><strong>Laboratorio autorizado</strong><span>No ejecuta comandos reales, no abre conexiones y no accede a archivos del dispositivo.</span></div>
+        <div class="terminal-shell" data-terminal-game>
+          <div class="terminal-toolbar"><span aria-hidden="true">● ● ●</span><strong>server-lab · simulación local</strong></div>
+          <ol class="terminal-log" data-terminal-log role="log" aria-live="polite" aria-relevant="additions text"></ol>
+          <form class="terminal-form" data-terminal-form><label for="terminal-command"><span data-terminal-prompt>analyst@lab:/$</span><span class="visually-hidden">Comando de laboratorio</span></label><input id="terminal-command" data-terminal-input type="text" maxlength="120" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="terminal-help"><button type="submit">Ejecutar</button></form>
+          <p id="terminal-help" class="terminal-help">Escribe <code>help</code> para consultar comandos. Usa las flechas arriba y abajo para recorrer tu historial.</p>
+        </div>
+        <div class="button-row"><button class="button" type="button" data-terminal-hint>Solicitar pista</button><button class="button button-secondary" type="button" data-terminal-help-button>Ver ayuda</button><button class="button button-secondary" type="button" data-terminal-clear>Limpiar salida</button><button class="button button-secondary" type="button" data-terminal-reset>Reiniciar laboratorio</button></div>
+        <p class="feedback" data-terminal-feedback data-feedback aria-live="polite"></p>
+      </div>
+    </section>
+
+    <noscript><section class="section"><div class="container narrow callout"><strong>JavaScript está desactivado</strong>Los juegos interactivos necesitan JavaScript. Puedes continuar aprendiendo desde la ruta, las situaciones y los retos disponibles en la navegación principal.</div></section></noscript>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><strong>Ruta Cibersegura</strong><p>Practicar también es aprender a detenerse.</p></div><p><a href="acerca.html">Acerca del proyecto</a> · <span data-current-year></span></p></div></footer>
+</body>
+</html>

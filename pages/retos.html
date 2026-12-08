@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Retos de pensamiento computacional aplicados a la ciberseguridad.">
+  <title>Retos computacionales | Ruta Cibersegura</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/main.js" defer></script><script src="../js/progress.js" defer></script><script src="../js/challenges.js" defer></script>
+</head>
+<body data-page="retos">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header"><div class="container nav-shell"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RC</span><span>Ruta Cibersegura</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-menu-toggle><span class="menu-toggle-lines" aria-hidden="true"></span><span class="visually-hidden">Abrir menú</span></button><nav class="site-nav" id="main-navigation" aria-label="Navegación principal" data-navigation><ul class="nav-list"><li><a href="../index.html" data-nav="inicio">Inicio</a></li><li><a href="ruta-aprendizaje.html" data-nav="ruta">Ruta</a></li><li><a href="situaciones.html" data-nav="situaciones">Situaciones</a></li><li><a href="retos.html" data-nav="retos">Retos</a></li><li><a href="juegos.html" data-nav="juegos">Juegos</a></li><li><a href="evaluacion.html" data-nav="evaluacion">Evaluación</a></li><li><a href="glosario.html" data-nav="glosario">Glosario</a></li><li><a href="recursos.html" data-nav="recursos">Recursos</a></li><li><a href="acerca.html" data-nav="acerca">Acerca</a></li></ul></nav></div></header>
+  <main id="contenido">
+    <header class="page-hero"><div class="container"><span class="eyebrow">Retos computacionales</span><h1>Clasifica, ordena y construye soluciones</h1><p>Aplica abstracción y secuenciación a decisiones de seguridad digital. Puedes repetir cada reto hasta comprender el procedimiento.</p></div></header>
+    <section class="section section-alt" aria-labelledby="clasificar"><div class="container narrow">
+      <span class="eyebrow">Reto 1 · Clasificación</span><h2 id="clasificar">Selecciona todas las conductas seguras</h2><p>La clasificación permite agrupar acciones según sus características y consecuencias.</p>
+      <form class="activity" data-classification="reto-clasificacion"><fieldset><legend>Marca únicamente las acciones que reducen un riesgo.</legend><div class="option-list">
+        <label class="option"><input type="checkbox" data-safe="true" data-justification="Permite confirmar la solicitud mediante una dirección conocida, sin confiar en el enlace recibido."><span>Verificar un mensaje desde el sitio o aplicación oficial</span></label>
+        <label class="option"><input type="checkbox" data-safe="false" data-justification="Un código de verificación puede permitir que otra persona acceda a tu cuenta y nunca debe compartirse."><span>Compartir un código de verificación con un supuesto técnico</span></label>
+        <label class="option"><input type="checkbox" data-safe="true" data-justification="Solicitar apoyo ayuda a analizar la situación y evita actuar bajo presión o miedo."><span>Pedir ayuda ante una amenaza o situación confusa</span></label>
+        <label class="option"><input type="checkbox" data-safe="false" data-justification="Si una contraseña se filtra, reutilizarla puede comprometer todas las cuentas que utilizan la misma clave."><span>Usar la misma contraseña en todas las cuentas</span></label>
+        <label class="option"><input type="checkbox" data-safe="true" data-justification="Limitar permisos evita que una aplicación acceda a información que no necesita para funcionar."><span>Rechazar un permiso que una aplicación no necesita</span></label>
+      </div><button class="button" type="submit">Comprobar clasificación</button><div class="feedback" data-feedback aria-live="polite"></div></fieldset></form>
+    </div></section>
+    <section class="section" aria-labelledby="ordenar"><div class="container narrow">
+      <span class="eyebrow">Reto 2 · Secuenciación</span><h2 id="ordenar">Ordena una respuesta segura</h2><p>Usa las flechas para colocar las acciones desde el primer paso hasta el último. Este control funciona con ratón, pantalla táctil y teclado.</p>
+      <div class="activity" data-order-challenge="reto-secuencia" data-correct-order="detener,analizar,verificar,reportar,proteger">
+        <ol class="order-list" data-order-list>
+          <li class="order-item" data-step="verificar"><span class="order-position" data-position></span><span>Verificar mediante un canal conocido</span><span class="order-controls"><button type="button" data-move="up" aria-label="Subir Verificar">↑</button><button type="button" data-move="down" aria-label="Bajar Verificar">↓</button></span></li>
+          <li class="order-item" data-step="detener"><span class="order-position" data-position></span><span>Detenerse y no seguir la instrucción</span><span class="order-controls"><button type="button" data-move="up" aria-label="Subir Detenerse">↑</button><button type="button" data-move="down" aria-label="Bajar Detenerse">↓</button></span></li>
+          <li class="order-item" data-step="proteger"><span class="order-position" data-position></span><span>Proteger la cuenta según lo ocurrido</span><span class="order-controls"><button type="button" data-move="up" aria-label="Subir Proteger">↑</button><button type="button" data-move="down" aria-label="Bajar Proteger">↓</button></span></li>
+          <li class="order-item" data-step="analizar"><span class="order-position" data-position></span><span>Analizar señales, datos y posibles riesgos</span><span class="order-controls"><button type="button" data-move="up" aria-label="Subir Analizar">↑</button><button type="button" data-move="down" aria-label="Bajar Analizar">↓</button></span></li>
+          <li class="order-item" data-step="reportar"><span class="order-position" data-position></span><span>Reportar y solicitar apoyo</span><span class="order-controls"><button type="button" data-move="up" aria-label="Subir Reportar">↑</button><button type="button" data-move="down" aria-label="Bajar Reportar">↓</button></span></li>
+        </ol>
+        <p class="visually-hidden" data-order-status role="status" aria-live="polite" aria-atomic="true"></p>
+        <button class="button" type="button" data-check-order>Comprobar secuencia</button><p class="feedback" data-feedback aria-live="polite"></p>
+      </div>
+    </div></section>
+    <section class="section section-alt" aria-labelledby="cierre"><div class="container card"><div class="grid-2"><div><span class="eyebrow">Siguiente paso</span><h2 id="cierre">Comprueba tu aprendizaje</h2><p>La evaluación reúne privacidad, contraseñas, phishing, navegación y respuesta ante incidentes.</p></div><div class="button-row"><a class="button" href="evaluacion.html">Realizar evaluación</a><a class="button button-secondary" href="ruta-aprendizaje.html">Repasar módulos</a></div></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><strong>Ruta Cibersegura</strong><p>Convierte decisiones en procedimientos.</p></div><p><a href="acerca.html">Acerca del proyecto</a> · <span data-current-year></span></p></div></footer>
+</body>
+</html>

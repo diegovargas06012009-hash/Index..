@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Evalúa tus conocimientos de privacidad, contraseñas, phishing y navegación segura con diez preguntas y retroalimentación inmediata.">
+  <title>Evaluación | Ruta Cibersegura</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/main.js" defer></script><script src="../js/progress.js" defer></script><script src="../js/data/quiz-data.js" defer></script><script src="../js/quiz.js" defer></script>
+</head>
+<body data-page="evaluacion">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header"><div class="container nav-shell"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RC</span><span>Ruta Cibersegura</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-menu-toggle><span class="menu-toggle-lines" aria-hidden="true"></span><span class="visually-hidden">Abrir menú</span></button><nav class="site-nav" id="main-navigation" aria-label="Navegación principal" data-navigation><ul class="nav-list"><li><a href="../index.html" data-nav="inicio">Inicio</a></li><li><a href="ruta-aprendizaje.html" data-nav="ruta">Ruta</a></li><li><a href="situaciones.html" data-nav="situaciones">Situaciones</a></li><li><a href="retos.html" data-nav="retos">Retos</a></li><li><a href="juegos.html" data-nav="juegos">Juegos</a></li><li><a href="evaluacion.html" data-nav="evaluacion">Evaluación</a></li><li><a href="glosario.html" data-nav="glosario">Glosario</a></li><li><a href="recursos.html" data-nav="recursos">Recursos</a></li><li><a href="acerca.html" data-nav="acerca">Acerca</a></li></ul></nav></div></header>
+  <main id="contenido">
+    <header class="page-hero"><div class="container"><span class="eyebrow">Evaluación final</span><h1>Demuestra cómo analizas y decides</h1><p>Responde diez preguntas. Al finalizar conocerás tu puntuación y recibirás una explicación para cada respuesta.</p><div class="card narrow"><strong>Mejor resultado guardado:</strong> <span data-best-score>Sin intento</span><p data-storage-note hidden>Al abrir archivos directamente, la puntuación puede no conservarse entre páginas en algunos navegadores.</p></div></div></header>
+    <section class="section section-alt" aria-labelledby="instrucciones"><div class="container narrow"><div class="callout callout-info"><strong id="instrucciones">Instrucciones</strong>Selecciona una respuesta en cada pregunta. Puedes revisar tus elecciones antes de calcular el resultado. No hay límite de tiempo.</div></div></section>
+    <section class="section"><div class="container narrow">
+      <noscript><div class="callout"><strong>JavaScript está desactivado</strong>La evaluación interactiva necesita JavaScript. Los módulos y recursos educativos continúan disponibles desde la navegación principal.</div></noscript>
+      <form data-quiz-form>
+        <div class="button-row" data-quiz-actions><button class="button" type="submit">Calcular resultado</button><button class="button button-secondary" type="reset">Reiniciar evaluación</button></div>
+      </form>
+      <section class="quiz-result" data-quiz-result aria-live="polite" tabindex="-1" hidden></section>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><strong>Ruta Cibersegura</strong><p>Evaluar también es aprender.</p></div><p><a href="acerca.html">Acerca del proyecto</a> · <span data-current-year></span></p></div></footer>
+</body>
+</html>

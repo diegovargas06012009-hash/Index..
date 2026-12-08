@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Situaciones interactivas para analizar riesgos digitales.">
+  <title>Situaciones de análisis | Ruta Cibersegura</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/main.js" defer></script><script src="../js/progress.js" defer></script><script src="../js/situations.js" defer></script>
+</head>
+<body data-page="situaciones">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header"><div class="container nav-shell"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RC</span><span>Ruta Cibersegura</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-menu-toggle><span class="menu-toggle-lines" aria-hidden="true"></span><span class="visually-hidden">Abrir menú</span></button><nav class="site-nav" id="main-navigation" aria-label="Navegación principal" data-navigation><ul class="nav-list"><li><a href="../index.html" data-nav="inicio">Inicio</a></li><li><a href="ruta-aprendizaje.html" data-nav="ruta">Ruta</a></li><li><a href="situaciones.html" data-nav="situaciones">Situaciones</a></li><li><a href="retos.html" data-nav="retos">Retos</a></li><li><a href="juegos.html" data-nav="juegos">Juegos</a></li><li><a href="evaluacion.html" data-nav="evaluacion">Evaluación</a></li><li><a href="glosario.html" data-nav="glosario">Glosario</a></li><li><a href="recursos.html" data-nav="recursos">Recursos</a></li><li><a href="acerca.html" data-nav="acerca">Acerca</a></li></ul></nav></div></header>
+  <main id="contenido">
+    <header class="page-hero"><div class="container"><span class="eyebrow">Situaciones de análisis</span><h1>Observa las señales. Decide con evidencia.</h1><p>Cada caso sigue cuatro pasos: analiza el contexto, identifica el riesgo, elige una acción y revisa la explicación.</p></div></header>
+    <section class="section section-alt" aria-labelledby="metodo"><div class="container"><div class="section-heading"><h2 id="metodo">Método para analizar</h2></div><div class="grid-4"><article class="card"><span class="card-number">1</span><h3>Contexto</h3><p>¿Esperabas esta situación?</p></article><article class="card"><span class="card-number">2</span><h3>Señales</h3><p>¿Qué elementos llaman la atención?</p></article><article class="card"><span class="card-number">3</span><h3>Riesgo</h3><p>¿Qué podría quedar expuesto?</p></article><article class="card"><span class="card-number">4</span><h3>Acción</h3><p>¿Qué reduce mejor el riesgo?</p></article></div></div></section>
+
+    <section class="section" aria-labelledby="caso-premio"><div class="container narrow">
+      <span class="eyebrow">Caso 1 · Premio inesperado</span><h2 id="caso-premio">“Ganaste una consola”</h2>
+      <div class="scenario-message"><strong>Mensaje recibido</strong><p>“¡Felicidades! Tu número fue elegido. Entra ahora a premio-urgente.example y escribe tu usuario y contraseña. La oportunidad vence en cinco minutos”.</p></div>
+      <ul class="signal-list" aria-label="Señales que conviene analizar"><li>No participaste</li><li>Presión de tiempo</li><li>Dirección desconocida</li><li>Solicita contraseña</li></ul>
+      <form class="activity" data-situation="caso-premio"><fieldset><legend>¿Cuál es la respuesta más segura?</legend><div class="option-list">
+        <label class="option"><input type="radio" name="caso1" data-correct="false" data-feedback="Abrir el enlace y entregar la clave podría permitir el acceso a tu cuenta. La urgencia busca impedir que analices."><span>Abrir el enlace y completar los datos rápidamente</span></label>
+        <label class="option"><input type="radio" name="caso1" data-correct="true" data-feedback="Decisión segura. No interactuar, bloquear o reportar y avisar a una persona adulta corta el intento de engaño."><span>No abrir, reportar el mensaje y avisar a una persona adulta</span></label>
+        <label class="option"><input type="radio" name="caso1" data-correct="false" data-feedback="Reenviar el enlace puede exponer a tus contactos al mismo engaño."><span>Reenviarlo para preguntar si alguien más ganó</span></label>
+      </div><button class="button" type="submit">Analizar mi decisión</button><p class="feedback" data-feedback aria-live="polite"></p></fieldset></form>
+    </div></section>
+
+    <section class="section section-alt" aria-labelledby="caso-amistad"><div class="container narrow">
+      <span class="eyebrow">Caso 2 · Red social</span><h2 id="caso-amistad">Una cuenta desconocida pide información</h2>
+      <div class="scenario-message"><strong>Solicitud recibida</strong><p>Una cuenta sin publicaciones afirma estudiar cerca de ti. Pregunta tu horario de salida, dirección y si permaneces solo en casa.</p></div>
+      <form class="activity" data-situation="caso-amistad"><fieldset><legend>¿Qué decisión protege mejor tu privacidad?</legend><div class="option-list">
+        <label class="option"><input type="radio" name="caso2" data-correct="false" data-feedback="Los datos solicitados revelan tu rutina y ubicación. No deben entregarse a una cuenta desconocida."><span>Responder para comprobar si realmente estudia cerca</span></label>
+        <label class="option"><input type="radio" name="caso2" data-correct="false" data-feedback="Enviar un dato falso mantiene el contacto con una cuenta sospechosa y no elimina el riesgo."><span>Dar una dirección falsa y continuar la conversación</span></label>
+        <label class="option"><input type="radio" name="caso2" data-correct="true" data-feedback="Decisión segura. No responder, bloquear, reportar y pedir apoyo protege tu ubicación y rutina."><span>No responder, bloquear, reportar y comunicarlo a una persona adulta</span></label>
+      </div><button class="button" type="submit">Analizar mi decisión</button><p class="feedback" data-feedback aria-live="polite"></p></fieldset></form>
+    </div></section>
+
+    <section class="section" aria-labelledby="caso-cuenta"><div class="container narrow">
+      <span class="eyebrow">Caso 3 · Cuenta comprometida</span><h2 id="caso-cuenta">Aparece una sesión que no reconoces</h2>
+      <div class="scenario-message"><strong>Alerta de seguridad</strong><p>Al revisar tu cuenta encuentras un inicio de sesión desde un dispositivo desconocido y mensajes que tú no enviaste.</p></div>
+      <form class="activity" data-situation="caso-cuenta"><fieldset><legend>¿Qué procedimiento es más adecuado?</legend><div class="option-list">
+        <label class="option"><input type="radio" name="caso3" data-correct="true" data-feedback="Decisión segura. Pedir apoyo, cerrar sesiones, cambiar la contraseña y revisar la cuenta responde a las evidencias observadas."><span>Pedir ayuda, cerrar sesiones desconocidas, cambiar la clave y revisar la cuenta</span></label>
+        <label class="option"><input type="radio" name="caso3" data-correct="false" data-feedback="Ignorar señales concretas permite que la otra persona conserve el acceso."><span>Esperar varios días para comprobar si vuelve a ocurrir</span></label>
+        <label class="option"><input type="radio" name="caso3" data-correct="false" data-feedback="Publicar la contraseña expone la cuenta a más personas y aumenta el problema."><span>Publicar la contraseña para preguntar quién la utilizó</span></label>
+      </div><button class="button" type="submit">Analizar mi decisión</button><p class="feedback" data-feedback aria-live="polite"></p></fieldset></form>
+      <div class="button-row"><a class="button" href="retos.html">Continuar con los retos</a></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><strong>Ruta Cibersegura</strong><p>Analiza antes de actuar.</p></div><p><a href="acerca.html">Acerca del proyecto</a> · <span data-current-year></span></p></div></footer>
+</body>
+</html>

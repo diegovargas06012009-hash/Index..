@@ -1,0 +1,173 @@
+{
+  "records": [
+    {
+      "number": 1,
+      "title": "Pantalla de inicio",
+      "description": "Presentación de Ruta Cibersegura y accesos principales para iniciar el aprendizaje y explorar situaciones de seguridad digital.",
+      "file": "anexo-01.png",
+      "source": "index.html"
+    },
+    {
+      "number": 2,
+      "title": "Ruta de aprendizaje",
+      "description": "Organización del recorrido educativo y panel de avance, desde el cual el estudiante consulta su progreso y accede a los módulos.",
+      "file": "anexo-02.png",
+      "source": "pages/ruta-aprendizaje.html"
+    },
+    {
+      "number": 3,
+      "title": "Ciberseguridad y valor de la información",
+      "description": "Introducción a la protección de la información y al reconocimiento de activos digitales, riesgos y consecuencias.",
+      "file": "anexo-03.png",
+      "source": "pages/modulos/modulo-01-ciberseguridad.html"
+    },
+    {
+      "number": 4,
+      "title": "Datos personales y privacidad",
+      "description": "Contenido formativo sobre datos personales, huella digital y criterios para compartir únicamente la información necesaria.",
+      "file": "anexo-04.png",
+      "source": "pages/modulos/modulo-02-privacidad.html"
+    },
+    {
+      "number": 5,
+      "title": "Contraseñas y protección de cuentas",
+      "description": "Comparación de patrones de contraseñas y recomendaciones para fortalecer el acceso a las cuentas.",
+      "file": "anexo-05.png",
+      "source": "pages/modulos/modulo-03-contrasenas.html"
+    },
+    {
+      "number": 6,
+      "title": "Phishing y mensajes sospechosos",
+      "description": "Explicación del phishing mediante un mensaje de ejemplo y señales que ayudan a reconocer intentos de engaño.",
+      "file": "anexo-06.png",
+      "source": "pages/modulos/modulo-04-phishing.html"
+    },
+    {
+      "number": 7,
+      "title": "Navegación segura",
+      "description": "Comprobaciones antes de visitar sitios, descargar archivos y conceder permisos a las aplicaciones.",
+      "file": "anexo-07.png",
+      "source": "pages/modulos/modulo-05-navegacion.html"
+    },
+    {
+      "number": 8,
+      "title": "Actuación ante situaciones sospechosas",
+      "description": "Procedimiento para detenerse, verificar, reportar y protegerse ante una posible amenaza digital.",
+      "file": "anexo-08.png",
+      "source": "pages/modulos/modulo-06-actuacion.html"
+    },
+    {
+      "number": 9,
+      "title": "Actividad de aprendizaje con retroalimentación",
+      "description": "Ejemplo de una respuesta correcta en el módulo de phishing. El programa confirma la elección y explica por qué solicitar una contraseña representa un riesgo.",
+      "file": "anexo-09.png",
+      "source": "pages/modulos/modulo-04-phishing.html"
+    },
+    {
+      "number": 10,
+      "title": "Registro del avance del estudiante",
+      "description": "El panel refleja un módulo completado durante el recorrido de demostración y presenta el porcentaje de avance almacenado en el navegador.",
+      "file": "anexo-10.png",
+      "source": "pages/ruta-aprendizaje.html"
+    },
+    {
+      "number": 11,
+      "title": "Análisis de una situación de riesgo",
+      "description": "Caso de un premio inesperado que solicita credenciales. Se muestran las señales de alerta, la decisión seleccionada y su explicación.",
+      "file": "anexo-11.png",
+      "source": "pages/situaciones.html"
+    },
+    {
+      "number": 12,
+      "title": "Reto de clasificación",
+      "description": "Actividad que solicita identificar las conductas seguras entre distintas acciones relacionadas con mensajes, contraseñas y permisos.",
+      "file": "anexo-12.png",
+      "source": "pages/retos.html"
+    },
+    {
+      "number": 13,
+      "title": "Reto de secuenciación",
+      "description": "Actividad para ordenar los pasos de una respuesta segura mediante controles de subir y bajar, y comprobar la secuencia construida.",
+      "file": "anexo-13.png",
+      "source": "pages/retos.html"
+    },
+    {
+      "number": 14,
+      "title": "Catálogo de juegos educativos",
+      "description": "Menú de las cinco misiones interactivas, con su nivel de dificultad, propósito y acceso a cada juego.",
+      "file": "anexo-14.png",
+      "source": "pages/juegos.html"
+    },
+    {
+      "number": 15,
+      "title": "Detective de phishing",
+      "description": "Juego de análisis de mensajes en el que se identifican señales sospechosas y se determina si un mensaje es legítimo o fraudulento.",
+      "file": "anexo-15.png",
+      "source": "pages/juegos.html"
+    },
+    {
+      "number": 16,
+      "title": "Cyber Match",
+      "description": "Tablero de herramientas de protección digital que se combinan para alcanzar los objetivos de cada reto.",
+      "file": "anexo-16.png",
+      "source": "pages/juegos.html"
+    },
+    {
+      "number": 17,
+      "title": "Cyber Runner",
+      "description": "Juego de carriles para evitar amenazas y recoger decisiones protectoras. La pantalla muestra el escenario, los controles y el seguimiento de la misión.",
+      "file": "anexo-17.png",
+      "source": "pages/juegos.html"
+    },
+    {
+      "number": 18,
+      "title": "Firewall Defender",
+      "description": "Tutorial de defensa del servidor escolar que presenta decisiones de protección antes de avanzar a las oleadas de amenazas.",
+      "file": "anexo-18.png",
+      "source": "pages/juegos.html"
+    },
+    {
+      "number": 19,
+      "title": "Terminal Cibersegura",
+      "description": "Simulación de una terminal de laboratorio con objetivos, salida de comandos y campo de entrada para investigar un entorno ficticio.",
+      "file": "anexo-19.png",
+      "source": "pages/juegos.html"
+    },
+    {
+      "number": 20,
+      "title": "Evaluación de conocimientos",
+      "description": "Cuestionario de diez preguntas de opción múltiple para comprobar los aprendizajes sobre seguridad digital. La captura muestra el inicio del formulario.",
+      "file": "anexo-20.png",
+      "source": "pages/evaluacion.html"
+    },
+    {
+      "number": 21,
+      "title": "Resultado de la evaluación",
+      "description": "Ejemplo de una evaluación completada durante la demostración. El sistema presenta la puntuación obtenida y un mensaje de retroalimentación.",
+      "file": "anexo-21.png",
+      "source": "pages/evaluacion.html"
+    },
+    {
+      "number": 22,
+      "title": "Glosario de ciberseguridad",
+      "description": "Consulta de términos de seguridad digital mediante un buscador y filtros por categoría, acompañados de definiciones breves.",
+      "file": "anexo-22.png",
+      "source": "pages/glosario.html"
+    },
+    {
+      "number": 23,
+      "title": "Recursos de apoyo",
+      "description": "Material de consulta con recomendaciones y procedimientos para reforzar los hábitos de seguridad digital.",
+      "file": "anexo-23.png",
+      "source": "pages/recursos.html"
+    },
+    {
+      "number": 24,
+      "title": "Información del proyecto",
+      "description": "Presentación del propósito educativo de Ruta Cibersegura y de la Unidad Educativa Fiscal Dolores Sucre.",
+      "file": "anexo-24.png",
+      "source": "pages/acerca.html"
+    }
+  ],
+  "errors": []
+}
